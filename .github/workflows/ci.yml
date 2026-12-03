@@ -36,7 +36,7 @@ jobs:
             exit 1
           fi
 
-      - name: install.sh places both skills, and replaces on reinstall
+      - name: install.sh places every skill, and replaces on reinstall
         run: |
           set -eu
           work=$(mktemp -d)
@@ -44,6 +44,7 @@ jobs:
           "$GITHUB_WORKSPACE/skills/install.sh" all --project
           test -f .claude/skills/enprompta-instrumentation/SKILL.md
           test -f .claude/skills/enprompta/SKILL.md
+          test -f .claude/skills/enprompta-agent-eval/SKILL.md
 
           # A file deleted upstream must not survive a reinstall.
           touch .claude/skills/enprompta/reference/RETIRED.md

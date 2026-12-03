@@ -7,7 +7,8 @@ GitHub Copilot, or any client that supports the open Agent Skills standard with
 [`npx skills`](https://github.com/vercel-labs/skills).
 
 Together they cover the loop end to end: **instrument an app → get traces →
-triage failures → run evals.**
+triage failures → run evals.** `enprompta-agent-eval` also works on its own,
+with no account.
 
 ## Skills
 
@@ -41,6 +42,30 @@ server.
 npx skills add enprompta/enprompta-skills --skill enprompta
 ```
 
+### `enprompta-agent-eval`
+Evaluate an agent locally, no account needed. Deterministic graders check:
+- tool choice, arguments and order
+- forbidden actions
+- end state
+- prompt-injection resistance
+- PII leakage
+- loops
+
+Repeated runs give pass^k reliability, with cost and latency alongside. A gate
+returns PASS / FAIL / INCONCLUSIVE with a CI exit code. Missing evidence is
+reported as missing, never as a pass. Standard-library Python; results can
+optionally be uploaded to Enprompta.
+
+```bash
+npx skills add enprompta/enprompta-skills --skill enprompta-agent-eval
+```
+
+> 🧪 **v0.1.** Covered by 35 tests, including parity with the Enprompta
+> evaluator engine and an offline benchmark on recorded
+> [worldcup2026](https://github.com/enprompta/worldcup2026) trials with 11 seeded
+> failures. The live adapter for the real agent hasn't been run against the API
+> yet.
+
 ## Install without `npx`
 
 `skills/install.sh` copies a skill folder into any agent's skills directory —
@@ -49,7 +74,7 @@ somewhere other than `.claude/skills`. It replaces an existing install rather
 than merging into it, so a reference page retired upstream doesn't linger.
 
 ```bash
-skills/install.sh                                   # both skills, ./.claude/skills
+skills/install.sh                                   # all skills, ./.claude/skills
 skills/install.sh enprompta-instrumentation --user  # ~/.claude/skills
 skills/install.sh all --dir ~/.cursor/skills        # any other agent
 skills/install.sh --help
@@ -75,6 +100,7 @@ Flat skills layout that `npx skills` reads directly:
 skills/
   enprompta-instrumentation/SKILL.md   (+ reference/)
   enprompta/SKILL.md                   (+ reference/)
+  enprompta-agent-eval/SKILL.md        (+ reference/, scripts/, examples/, tests/)
 ```
 
 ## Source of truth & updates
