@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """enprompta-agent-eval: local-first, deterministic evaluation for AI agents.
 
-Standard library only (Python 3.9+). No account, no network, unless you
+Standard library only (Python 3.10+). No account, no network, unless you
 explicitly run `upload`.
 
 Pipeline

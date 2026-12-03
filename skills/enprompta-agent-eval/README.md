@@ -60,7 +60,7 @@ Treat it as a worked adapter.
 | Path | |
 |---|---|
 | `SKILL.md` | Instructions for the coding agent |
-| `scripts/agent_eval.py` | `run`, `grade`, `report`, `upload`, `normalize`. Python 3.9+ stdlib. |
+| `scripts/agent_eval.py` | `run`, `grade`, `report`, `upload`, `normalize`. Python 3.10+ stdlib. |
 | `reference/` | Case and trial formats, graders, gate rules, safety controls, optional upload |
 | `examples/worldcup/` | Cases, gate, budget, replay agent, live adapter |
 | `tests/` | Unit tests, engine-parity tests, the worldcup benchmark |

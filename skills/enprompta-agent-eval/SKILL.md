@@ -23,7 +23,7 @@ compatible_agents:
 # Enprompta: agent evaluation
 
 A local, deterministic evaluation loop for agents. One script, standard-library
-Python 3.9+, no account, no network beyond the user's own agent:
+Python 3.10+, no account, no network beyond the user's own agent:
 
 ```
 cases.jsonl ─► run (k trials per case) ─► grade ─► report (+ gate) ─► exit code
