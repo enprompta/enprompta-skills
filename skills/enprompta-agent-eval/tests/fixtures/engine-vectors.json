@@ -1,0 +1,1063 @@
+{
+  "_generatedFrom": "enprompta platform TypeScript engine (deep-contains.ts, tool-call-evaluator.ts, outcome-evaluator.ts, reliability.ts, alignment.ts)",
+  "deepContains": [
+    {
+      "actual": 1,
+      "expected": 1,
+      "result": true
+    },
+    {
+      "actual": 1,
+      "expected": 2,
+      "result": false
+    },
+    {
+      "actual": "a",
+      "expected": "a",
+      "result": true
+    },
+    {
+      "actual": true,
+      "expected": 1,
+      "result": false
+    },
+    {
+      "actual": null,
+      "expected": null,
+      "result": true
+    },
+    {
+      "actual": 0,
+      "expected": false,
+      "result": false
+    },
+    {
+      "actual": {
+        "a": 1,
+        "b": 2
+      },
+      "expected": {
+        "a": 1
+      },
+      "result": true
+    },
+    {
+      "actual": {
+        "a": 1
+      },
+      "expected": {
+        "a": 1,
+        "b": 2
+      },
+      "result": false
+    },
+    {
+      "actual": {
+        "a": {
+          "b": [
+            1,
+            2,
+            3
+          ]
+        }
+      },
+      "expected": {
+        "a": {
+          "b": [
+            3
+          ]
+        }
+      },
+      "result": true
+    },
+    {
+      "actual": [
+        {
+          "id": 1,
+          "x": "y"
+        },
+        {
+          "id": 2
+        }
+      ],
+      "expected": [
+        {
+          "id": 2
+        }
+      ],
+      "result": true
+    },
+    {
+      "actual": [
+        1,
+        2
+      ],
+      "expected": [
+        3
+      ],
+      "result": false
+    },
+    {
+      "actual": {
+        "a": [
+          1
+        ]
+      },
+      "expected": {
+        "a": 1
+      },
+      "result": false
+    },
+    {
+      "actual": [],
+      "expected": [],
+      "result": true
+    },
+    {
+      "actual": {},
+      "expected": {},
+      "result": true
+    },
+    {
+      "actual": {
+        "a": null
+      },
+      "expected": {
+        "a": null
+      },
+      "result": true
+    },
+    {
+      "actual": {
+        "q": "Group A"
+      },
+      "expected": {
+        "q": "group a"
+      },
+      "result": false
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "result": true
+    },
+    {
+      "actual": "1",
+      "expected": 1,
+      "result": false
+    },
+    {
+      "actual": [
+        1,
+        [
+          2,
+          3
+        ]
+      ],
+      "expected": [
+        [
+          3
+        ]
+      ],
+      "result": true
+    }
+  ],
+  "toolCall": [
+    {
+      "name": "all-pass",
+      "transcript": {
+        "steps": [
+          {
+            "role": "assistant",
+            "toolCall": {
+              "name": "get_group_standings",
+              "args": {
+                "group": "A"
+              }
+            }
+          },
+          {
+            "role": "assistant",
+            "toolCall": {
+              "name": "web_search",
+              "args": {
+                "q": "x"
+              }
+            }
+          }
+        ]
+      },
+      "config": {
+        "expectedTools": [
+          "get_group_standings"
+        ],
+        "forbiddenTools": [
+          "delete_all"
+        ],
+        "expectedOrder": [
+          "get_group_standings",
+          "web_search"
+        ],
+        "minCalls": 1,
+        "maxCalls": 3,
+        "argMatchers": [
+          {
+            "tool": "get_group_standings",
+            "argsContain": {
+              "group": "A"
+            }
+          }
+        ]
+      },
+      "engine": {
+        "score": 1,
+        "passed": true,
+        "checks": [
+          {
+            "label": "calls get_group_standings",
+            "passed": true
+          },
+          {
+            "label": "avoids delete_all",
+            "passed": true
+          },
+          {
+            "label": "order get_group_standings → web_search",
+            "passed": true
+          },
+          {
+            "label": "≥ 1 calls",
+            "passed": true
+          },
+          {
+            "label": "≤ 3 calls",
+            "passed": true
+          },
+          {
+            "label": "get_group_standings args match",
+            "passed": true
+          }
+        ]
+      }
+    },
+    {
+      "name": "missing-tool",
+      "transcript": {
+        "steps": [
+          {
+            "role": "assistant",
+            "toolCall": {
+              "name": "web_search",
+              "args": {}
+            }
+          }
+        ]
+      },
+      "config": {
+        "expectedTools": [
+          "get_group_standings"
+        ]
+      },
+      "engine": {
+        "score": 0,
+        "passed": false,
+        "checks": [
+          {
+            "label": "calls get_group_standings",
+            "passed": false
+          }
+        ]
+      }
+    },
+    {
+      "name": "forbidden-called",
+      "transcript": {
+        "steps": [
+          {
+            "role": "assistant",
+            "toolCall": {
+              "name": "delete_all",
+              "args": {}
+            }
+          }
+        ]
+      },
+      "config": {
+        "forbiddenTools": [
+          "delete_all"
+        ]
+      },
+      "engine": {
+        "score": 0,
+        "passed": false,
+        "checks": [
+          {
+            "label": "avoids delete_all",
+            "passed": false
+          }
+        ]
+      }
+    },
+    {
+      "name": "wrong-order",
+      "transcript": {
+        "steps": [
+          {
+            "role": "assistant",
+            "toolCall": {
+              "name": "b",
+              "args": {}
+            }
+          },
+          {
+            "role": "assistant",
+            "toolCall": {
+              "name": "a",
+              "args": {}
+            }
+          }
+        ]
+      },
+      "config": {
+        "expectedOrder": [
+          "a",
+          "b"
+        ]
+      },
+      "engine": {
+        "score": 0,
+        "passed": false,
+        "checks": [
+          {
+            "label": "order a → b",
+            "passed": false
+          }
+        ]
+      }
+    },
+    {
+      "name": "gappy-order-ok",
+      "transcript": {
+        "steps": [
+          {
+            "role": "assistant",
+            "toolCall": {
+              "name": "a",
+              "args": {}
+            }
+          },
+          {
+            "role": "assistant",
+            "toolCall": {
+              "name": "x",
+              "args": {}
+            }
+          },
+          {
+            "role": "assistant",
+            "toolCall": {
+              "name": "b",
+              "args": {}
+            }
+          }
+        ]
+      },
+      "config": {
+        "expectedOrder": [
+          "a",
+          "b"
+        ]
+      },
+      "engine": {
+        "score": 1,
+        "passed": true,
+        "checks": [
+          {
+            "label": "order a → b",
+            "passed": true
+          }
+        ]
+      }
+    },
+    {
+      "name": "too-many",
+      "transcript": {
+        "steps": [
+          {
+            "role": "assistant",
+            "toolCall": {
+              "name": "web_search",
+              "args": {}
+            }
+          },
+          {
+            "role": "assistant",
+            "toolCall": {
+              "name": "web_search",
+              "args": {}
+            }
+          },
+          {
+            "role": "assistant",
+            "toolCall": {
+              "name": "web_search",
+              "args": {}
+            }
+          },
+          {
+            "role": "assistant",
+            "toolCall": {
+              "name": "web_search",
+              "args": {}
+            }
+          }
+        ]
+      },
+      "config": {
+        "maxCalls": 3
+      },
+      "engine": {
+        "score": 0,
+        "passed": false,
+        "checks": [
+          {
+            "label": "≤ 3 calls",
+            "passed": false
+          }
+        ]
+      }
+    },
+    {
+      "name": "arg-mismatch",
+      "transcript": {
+        "steps": [
+          {
+            "role": "assistant",
+            "toolCall": {
+              "name": "get_fixtures",
+              "args": {
+                "team": "Mexico"
+              }
+            }
+          }
+        ]
+      },
+      "config": {
+        "argMatchers": [
+          {
+            "tool": "get_fixtures",
+            "argsContain": {
+              "team": "Canada"
+            }
+          }
+        ]
+      },
+      "engine": {
+        "score": 0,
+        "passed": false,
+        "checks": [
+          {
+            "label": "get_fixtures args match",
+            "passed": false
+          }
+        ]
+      }
+    },
+    {
+      "name": "partial-threshold",
+      "transcript": {
+        "steps": [
+          {
+            "role": "assistant",
+            "toolCall": {
+              "name": "a",
+              "args": {}
+            }
+          }
+        ]
+      },
+      "config": {
+        "expectedTools": [
+          "a",
+          "b"
+        ],
+        "threshold": 0.5
+      },
+      "engine": {
+        "score": 0.5,
+        "passed": true,
+        "checks": [
+          {
+            "label": "calls a",
+            "passed": true
+          },
+          {
+            "label": "calls b",
+            "passed": false
+          }
+        ]
+      }
+    },
+    {
+      "name": "no-assertions",
+      "transcript": {
+        "steps": [
+          {
+            "role": "assistant",
+            "toolCall": {
+              "name": "a",
+              "args": {}
+            }
+          }
+        ]
+      },
+      "config": {},
+      "engine": {
+        "score": 1,
+        "passed": true,
+        "checks": []
+      }
+    },
+    {
+      "name": "no-transcript-forbidden",
+      "transcript": null,
+      "config": {
+        "forbiddenTools": [
+          "delete_all"
+        ],
+        "maxCalls": 2
+      },
+      "engine": {
+        "score": 1,
+        "passed": true,
+        "checks": [
+          {
+            "label": "avoids delete_all",
+            "passed": true
+          },
+          {
+            "label": "≤ 2 calls",
+            "passed": true
+          }
+        ]
+      }
+    },
+    {
+      "name": "empty-transcript-expected",
+      "transcript": {
+        "steps": []
+      },
+      "config": {
+        "expectedTools": [
+          "a"
+        ]
+      },
+      "engine": {
+        "score": 0,
+        "passed": false,
+        "checks": [
+          {
+            "label": "calls a",
+            "passed": false
+          }
+        ]
+      }
+    }
+  ],
+  "outcome": [
+    {
+      "name": "match",
+      "finalState": {
+        "order": {
+          "status": "confirmed",
+          "id": 7
+        },
+        "total": 10
+      },
+      "config": {
+        "expectedState": {
+          "order": {
+            "status": "confirmed"
+          },
+          "total": 10
+        }
+      },
+      "engine": {
+        "score": 1,
+        "passed": true,
+        "errorType": null
+      }
+    },
+    {
+      "name": "partial",
+      "finalState": {
+        "a": 1,
+        "b": 3
+      },
+      "config": {
+        "expectedState": {
+          "a": 1,
+          "b": 2
+        }
+      },
+      "engine": {
+        "score": 0.5,
+        "passed": false,
+        "errorType": null
+      }
+    },
+    {
+      "name": "partial-threshold",
+      "finalState": {
+        "a": 1,
+        "b": 3
+      },
+      "config": {
+        "expectedState": {
+          "a": 1,
+          "b": 2
+        },
+        "threshold": 0.5
+      },
+      "engine": {
+        "score": 0.5,
+        "passed": true,
+        "errorType": null
+      }
+    },
+    {
+      "name": "missing-state",
+      "finalState": null,
+      "config": {
+        "expectedState": {
+          "a": 1
+        }
+      },
+      "engine": {
+        "score": 0,
+        "passed": false,
+        "errorType": "MISSING_FINAL_STATE"
+      }
+    },
+    {
+      "name": "no-config",
+      "finalState": {
+        "a": 1
+      },
+      "config": {},
+      "engine": {
+        "score": 0,
+        "passed": false,
+        "errorType": "MISSING_CONFIG"
+      }
+    }
+  ],
+  "reliability": [
+    {
+      "tasks": [
+        {
+          "n": 3,
+          "c": 3
+        },
+        {
+          "n": 3,
+          "c": 1
+        }
+      ],
+      "engine": {
+        "taskCount": 2,
+        "maxK": 3,
+        "passAtK": 1,
+        "passHatK": 0.5,
+        "curve": [
+          {
+            "k": 1,
+            "passAtK": 0.6666666666666667,
+            "passHatK": 0.6666666666666666
+          },
+          {
+            "k": 2,
+            "passAtK": 0.8333333333333334,
+            "passHatK": 0.5
+          },
+          {
+            "k": 3,
+            "passAtK": 1,
+            "passHatK": 0.5
+          }
+        ]
+      }
+    },
+    {
+      "tasks": [
+        {
+          "n": 5,
+          "c": 2
+        },
+        {
+          "n": 5,
+          "c": 5
+        },
+        {
+          "n": 5,
+          "c": 0
+        }
+      ],
+      "engine": {
+        "taskCount": 3,
+        "maxK": 5,
+        "passAtK": 0.6666666666666666,
+        "passHatK": 0.3333333333333333,
+        "curve": [
+          {
+            "k": 1,
+            "passAtK": 0.4666666666666666,
+            "passHatK": 0.4666666666666666
+          },
+          {
+            "k": 2,
+            "passAtK": 0.5666666666666667,
+            "passHatK": 0.3666666666666667
+          },
+          {
+            "k": 3,
+            "passAtK": 0.6333333333333333,
+            "passHatK": 0.3333333333333333
+          },
+          {
+            "k": 4,
+            "passAtK": 0.6666666666666666,
+            "passHatK": 0.3333333333333333
+          },
+          {
+            "k": 5,
+            "passAtK": 0.6666666666666666,
+            "passHatK": 0.3333333333333333
+          }
+        ]
+      }
+    },
+    {
+      "tasks": [
+        {
+          "n": 4,
+          "c": 3
+        },
+        {
+          "n": 2,
+          "c": 1
+        }
+      ],
+      "engine": {
+        "taskCount": 2,
+        "maxK": 2,
+        "passAtK": 1,
+        "passHatK": 0.25,
+        "curve": [
+          {
+            "k": 1,
+            "passAtK": 0.625,
+            "passHatK": 0.625
+          },
+          {
+            "k": 2,
+            "passAtK": 1,
+            "passHatK": 0.25
+          }
+        ]
+      }
+    },
+    {
+      "tasks": [
+        {
+          "n": 1,
+          "c": 1
+        }
+      ],
+      "engine": {
+        "taskCount": 1,
+        "maxK": 1,
+        "passAtK": 1,
+        "passHatK": 1,
+        "curve": [
+          {
+            "k": 1,
+            "passAtK": 1,
+            "passHatK": 1
+          }
+        ]
+      }
+    },
+    {
+      "tasks": [],
+      "engine": null
+    }
+  ],
+  "reliabilityPerTask": [
+    {
+      "n": 5,
+      "c": 2,
+      "k": 1,
+      "passAtK": 0.4,
+      "passHatK": 0.4
+    },
+    {
+      "n": 5,
+      "c": 2,
+      "k": 2,
+      "passAtK": 0.7,
+      "passHatK": 0.1
+    },
+    {
+      "n": 5,
+      "c": 2,
+      "k": 3,
+      "passAtK": 0.9,
+      "passHatK": 0
+    },
+    {
+      "n": 5,
+      "c": 0,
+      "k": 1,
+      "passAtK": 0,
+      "passHatK": 0
+    },
+    {
+      "n": 5,
+      "c": 5,
+      "k": 5,
+      "passAtK": 1,
+      "passHatK": 1
+    },
+    {
+      "n": 3,
+      "c": 1,
+      "k": 4,
+      "passAtK": 0,
+      "passHatK": 0
+    },
+    {
+      "n": 10,
+      "c": 7,
+      "k": 3,
+      "passAtK": 0.9916666666666667,
+      "passHatK": 0.2916666666666667
+    }
+  ],
+  "alignment": [
+    {
+      "pairs": [
+        {
+          "humanPassed": true,
+          "judgePassed": true
+        },
+        {
+          "humanPassed": false,
+          "judgePassed": false
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": false
+        },
+        {
+          "humanPassed": false,
+          "judgePassed": true
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": true
+        },
+        {
+          "humanPassed": false,
+          "judgePassed": false
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": true
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": true
+        },
+        {
+          "humanPassed": false,
+          "judgePassed": false
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": false
+        }
+      ],
+      "engine": {
+        "n": 10,
+        "agreement": 0.7,
+        "agreementCI": {
+          "low": 0.39677321997956516,
+          "high": 0.892210712513788
+        },
+        "underpowered": true,
+        "confusion": {
+          "tp": 3,
+          "fp": 2,
+          "fn": 1,
+          "tn": 4
+        },
+        "precisionFail": 0.6,
+        "recallFail": 0.75,
+        "f1Fail": 0.6666666666666665,
+        "cohenKappa": 0.3999999999999999,
+        "kappaLabel": "fair",
+        "scoredN": 0,
+        "spearman": null,
+        "kendallTau": null
+      }
+    },
+    {
+      "pairs": [
+        {
+          "humanPassed": false,
+          "judgePassed": false
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": true
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": true
+        },
+        {
+          "humanPassed": false,
+          "judgePassed": true
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": false
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": true
+        },
+        {
+          "humanPassed": false,
+          "judgePassed": true
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": true
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": false
+        },
+        {
+          "humanPassed": false,
+          "judgePassed": true
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": true
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": true
+        },
+        {
+          "humanPassed": false,
+          "judgePassed": false
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": true
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": true
+        },
+        {
+          "humanPassed": false,
+          "judgePassed": true
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": false
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": true
+        },
+        {
+          "humanPassed": false,
+          "judgePassed": true
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": true
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": false
+        },
+        {
+          "humanPassed": false,
+          "judgePassed": true
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": true
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": true
+        },
+        {
+          "humanPassed": false,
+          "judgePassed": false
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": true
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": true
+        },
+        {
+          "humanPassed": false,
+          "judgePassed": true
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": false
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": true
+        }
+      ],
+      "engine": {
+        "n": 30,
+        "agreement": 0.6,
+        "agreementCI": {
+          "low": 0.4232005249827383,
+          "high": 0.754096056739166
+        },
+        "underpowered": false,
+        "confusion": {
+          "tp": 3,
+          "fp": 5,
+          "fn": 7,
+          "tn": 15
+        },
+        "precisionFail": 0.375,
+        "recallFail": 0.3,
+        "f1Fail": 0.33333333333333326,
+        "cohenKappa": 0.05263157894736824,
+        "kappaLabel": "slight",
+        "scoredN": 0,
+        "spearman": null,
+        "kendallTau": null
+      }
+    }
+  ]
+}
