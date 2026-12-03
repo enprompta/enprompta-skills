@@ -1,0 +1,2322 @@
+{
+  "_generatedFrom": "enprompta platform src/lib/evaluation/alignment.ts",
+  "alignment": [
+    {
+      "pairs": [],
+      "report": {
+        "n": 0,
+        "agreement": 0,
+        "agreementCI": {
+          "low": 0,
+          "high": 0
+        },
+        "underpowered": true,
+        "confusion": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0
+        },
+        "precisionFail": null,
+        "recallFail": null,
+        "f1Fail": null,
+        "cohenKappa": 0,
+        "kappaLabel": "poor",
+        "scoredN": 0,
+        "spearman": null,
+        "kendallTau": null
+      }
+    },
+    {
+      "pairs": [
+        {
+          "humanPassed": false,
+          "judgePassed": false
+        }
+      ],
+      "report": {
+        "n": 1,
+        "agreement": 1,
+        "agreementCI": {
+          "low": 0.2065432914738929,
+          "high": 1
+        },
+        "underpowered": true,
+        "confusion": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0
+        },
+        "precisionFail": 1,
+        "recallFail": 1,
+        "f1Fail": 1,
+        "cohenKappa": 1,
+        "kappaLabel": "almost perfect",
+        "scoredN": 0,
+        "spearman": null,
+        "kendallTau": null
+      }
+    },
+    {
+      "pairs": [
+        {
+          "humanPassed": false,
+          "judgePassed": false,
+          "humanScore": 0.75,
+          "judgeScore": 0.7
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": true,
+          "humanScore": 0.75,
+          "judgeScore": 0.8
+        }
+      ],
+      "report": {
+        "n": 2,
+        "agreement": 1,
+        "agreementCI": {
+          "low": 0.34237195288961925,
+          "high": 1
+        },
+        "underpowered": true,
+        "confusion": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1
+        },
+        "precisionFail": 1,
+        "recallFail": 1,
+        "f1Fail": 1,
+        "cohenKappa": 1,
+        "kappaLabel": "almost perfect",
+        "scoredN": 2,
+        "spearman": null,
+        "kendallTau": null
+      }
+    },
+    {
+      "pairs": [
+        {
+          "humanPassed": false,
+          "judgePassed": false
+        },
+        {
+          "humanPassed": false,
+          "judgePassed": false
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": true
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": true
+        },
+        {
+          "humanPassed": false,
+          "judgePassed": false
+        }
+      ],
+      "report": {
+        "n": 5,
+        "agreement": 1,
+        "agreementCI": {
+          "low": 0.5655085052479191,
+          "high": 1
+        },
+        "underpowered": true,
+        "confusion": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 0,
+          "tn": 2
+        },
+        "precisionFail": 1,
+        "recallFail": 1,
+        "f1Fail": 1,
+        "cohenKappa": 1,
+        "kappaLabel": "almost perfect",
+        "scoredN": 0,
+        "spearman": null,
+        "kendallTau": null
+      }
+    },
+    {
+      "pairs": [
+        {
+          "humanPassed": true,
+          "judgePassed": true,
+          "humanScore": 0.75,
+          "judgeScore": 0.4
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": true,
+          "humanScore": 1,
+          "judgeScore": 0.9
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": true,
+          "humanScore": 0.75,
+          "judgeScore": 0.2
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": true,
+          "humanScore": 0.5,
+          "judgeScore": 0.5
+        },
+        {
+          "humanPassed": false,
+          "judgePassed": false,
+          "humanScore": 0.75,
+          "judgeScore": 0.2
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": true,
+          "humanScore": 0.75,
+          "judgeScore": 0.3
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": true,
+          "humanScore": 0.75,
+          "judgeScore": 0.1
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": false,
+          "humanScore": 0.75,
+          "judgeScore": 0.4
+        },
+        {
+          "humanPassed": false,
+          "judgePassed": false,
+          "humanScore": 0.5,
+          "judgeScore": 0.4
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": true,
+          "humanScore": 0.5,
+          "judgeScore": 0
+        }
+      ],
+      "report": {
+        "n": 10,
+        "agreement": 0.9,
+        "agreementCI": {
+          "low": 0.5958436145024278,
+          "high": 0.9821242504842788
+        },
+        "underpowered": true,
+        "confusion": {
+          "tp": 2,
+          "fp": 1,
+          "fn": 0,
+          "tn": 7
+        },
+        "precisionFail": 0.6666666666666666,
+        "recallFail": 1,
+        "f1Fail": 0.8,
+        "cohenKappa": 0.7368421052631581,
+        "kappaLabel": "substantial",
+        "scoredN": 10,
+        "spearman": 0.1901597073139162,
+        "kendallTau": 0.15027827244457206
+      }
+    },
+    {
+      "pairs": [
+        {
+          "humanPassed": true,
+          "judgePassed": false
+        },
+        {
+          "humanPassed": false,
+          "judgePassed": true
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": true
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": true
+        },
+        {
+          "humanPassed": false,
+          "judgePassed": false
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": true
+        },
+        {
+          "humanPassed": false,
+          "judgePassed": false
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": true
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": true
+        },
+        {
+          "humanPassed": false,
+          "judgePassed": false
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": true
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": true
+        },
+        {
+          "humanPassed": false,
+          "judgePassed": false
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": true
+        },
+        {
+          "humanPassed": false,
+          "judgePassed": false
+        },
+        {
+          "humanPassed": false,
+          "judgePassed": false
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": true
+        },
+        {
+          "humanPassed": false,
+          "judgePassed": false
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": true
+        },
+        {
+          "humanPassed": false,
+          "judgePassed": false
+        }
+      ],
+      "report": {
+        "n": 20,
+        "agreement": 0.9,
+        "agreementCI": {
+          "low": 0.6989617935882066,
+          "high": 0.9721341060158468
+        },
+        "underpowered": false,
+        "confusion": {
+          "tp": 8,
+          "fp": 1,
+          "fn": 1,
+          "tn": 10
+        },
+        "precisionFail": 0.8888888888888888,
+        "recallFail": 0.8888888888888888,
+        "f1Fail": 0.8888888888888888,
+        "cohenKappa": 0.797979797979798,
+        "kappaLabel": "substantial",
+        "scoredN": 0,
+        "spearman": null,
+        "kendallTau": null
+      }
+    },
+    {
+      "pairs": [
+        {
+          "humanPassed": true,
+          "judgePassed": true,
+          "humanScore": 0,
+          "judgeScore": 0.9
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": true,
+          "humanScore": 0.5,
+          "judgeScore": 0.8
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": true,
+          "humanScore": 0.25,
+          "judgeScore": 0.8
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": true,
+          "humanScore": 0,
+          "judgeScore": 0.3
+        },
+        {
+          "humanPassed": false,
+          "judgePassed": false,
+          "humanScore": 0.75,
+          "judgeScore": 1
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": true,
+          "humanScore": 0.25,
+          "judgeScore": 0
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": true,
+          "humanScore": 0.75,
+          "judgeScore": 0.7
+        },
+        {
+          "humanPassed": false,
+          "judgePassed": false,
+          "humanScore": 0.75,
+          "judgeScore": 0.9
+        },
+        {
+          "humanPassed": false,
+          "judgePassed": false,
+          "humanScore": 0.5,
+          "judgeScore": 0.2
+        },
+        {
+          "humanPassed": false,
+          "judgePassed": false,
+          "humanScore": 0.25,
+          "judgeScore": 0.7
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": true,
+          "humanScore": 0.25,
+          "judgeScore": 0.3
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": true,
+          "humanScore": 1,
+          "judgeScore": 0.7
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": true,
+          "humanScore": 0.75,
+          "judgeScore": 0.3
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": true,
+          "humanScore": 0.25,
+          "judgeScore": 0.9
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": false,
+          "humanScore": 0.5,
+          "judgeScore": 0.4
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": true,
+          "humanScore": 0,
+          "judgeScore": 0.1
+        },
+        {
+          "humanPassed": false,
+          "judgePassed": false,
+          "humanScore": 0.75,
+          "judgeScore": 0.4
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": true,
+          "humanScore": 1,
+          "judgeScore": 0.3
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": true,
+          "humanScore": 0.25,
+          "judgeScore": 1
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": true,
+          "humanScore": 0.5,
+          "judgeScore": 1
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": true,
+          "humanScore": 0.25,
+          "judgeScore": 0.8
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": true,
+          "humanScore": 0.75,
+          "judgeScore": 0.5
+        },
+        {
+          "humanPassed": false,
+          "judgePassed": false,
+          "humanScore": 0.25,
+          "judgeScore": 0.1
+        },
+        {
+          "humanPassed": false,
+          "judgePassed": true,
+          "humanScore": 0.25,
+          "judgeScore": 0.5
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": true,
+          "humanScore": 0.75,
+          "judgeScore": 0.6
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": true,
+          "humanScore": 0.5,
+          "judgeScore": 0.4
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": true,
+          "humanScore": 1,
+          "judgeScore": 0.9
+        },
+        {
+          "humanPassed": false,
+          "judgePassed": false,
+          "humanScore": 1,
+          "judgeScore": 0.3
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": true,
+          "humanScore": 0.5,
+          "judgeScore": 0.9
+        },
+        {
+          "humanPassed": false,
+          "judgePassed": true,
+          "humanScore": 0.5,
+          "judgeScore": 0.4
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": true,
+          "humanScore": 0.25,
+          "judgeScore": 1
+        },
+        {
+          "humanPassed": false,
+          "judgePassed": false,
+          "humanScore": 0.75,
+          "judgeScore": 0.5
+        },
+        {
+          "humanPassed": false,
+          "judgePassed": false,
+          "humanScore": 0.25,
+          "judgeScore": 0.8
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": true,
+          "humanScore": 0.5,
+          "judgeScore": 0.1
+        },
+        {
+          "humanPassed": false,
+          "judgePassed": false,
+          "humanScore": 0,
+          "judgeScore": 0.7
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": true,
+          "humanScore": 0.75,
+          "judgeScore": 1
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": true,
+          "humanScore": 0.25,
+          "judgeScore": 0.1
+        }
+      ],
+      "report": {
+        "n": 37,
+        "agreement": 0.918918918918919,
+        "agreementCI": {
+          "low": 0.7869900750149847,
+          "high": 0.9720399336036787
+        },
+        "underpowered": false,
+        "confusion": {
+          "tp": 10,
+          "fp": 1,
+          "fn": 2,
+          "tn": 24
+        },
+        "precisionFail": 0.9090909090909091,
+        "recallFail": 0.8333333333333334,
+        "f1Fail": 0.8695652173913043,
+        "cohenKappa": 0.8109028960817719,
+        "kappaLabel": "almost perfect",
+        "scoredN": 37,
+        "spearman": 0.07370978726077287,
+        "kendallTau": 0.060187267557797505
+      }
+    },
+    {
+      "pairs": [
+        {
+          "humanPassed": true,
+          "judgePassed": true
+        },
+        {
+          "humanPassed": false,
+          "judgePassed": false
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": true
+        },
+        {
+          "humanPassed": false,
+          "judgePassed": false
+        },
+        {
+          "humanPassed": false,
+          "judgePassed": true
+        },
+        {
+          "humanPassed": false,
+          "judgePassed": false
+        },
+        {
+          "humanPassed": false,
+          "judgePassed": false
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": false
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": true
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": true
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": true
+        },
+        {
+          "humanPassed": false,
+          "judgePassed": false
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": false
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": true
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": true
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": false
+        },
+        {
+          "humanPassed": false,
+          "judgePassed": false
+        },
+        {
+          "humanPassed": false,
+          "judgePassed": false
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": false
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": true
+        },
+        {
+          "humanPassed": false,
+          "judgePassed": false
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": true
+        },
+        {
+          "humanPassed": false,
+          "judgePassed": false
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": false
+        },
+        {
+          "humanPassed": false,
+          "judgePassed": false
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": true
+        },
+        {
+          "humanPassed": false,
+          "judgePassed": false
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": true
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": true
+        },
+        {
+          "humanPassed": false,
+          "judgePassed": false
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": true
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": false
+        },
+        {
+          "humanPassed": false,
+          "judgePassed": false
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": false
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": true
+        },
+        {
+          "humanPassed": false,
+          "judgePassed": false
+        },
+        {
+          "humanPassed": false,
+          "judgePassed": false
+        },
+        {
+          "humanPassed": false,
+          "judgePassed": false
+        },
+        {
+          "humanPassed": false,
+          "judgePassed": false
+        },
+        {
+          "humanPassed": false,
+          "judgePassed": true
+        },
+        {
+          "humanPassed": false,
+          "judgePassed": false
+        },
+        {
+          "humanPassed": false,
+          "judgePassed": false
+        },
+        {
+          "humanPassed": false,
+          "judgePassed": false
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": true
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": false
+        },
+        {
+          "humanPassed": false,
+          "judgePassed": false
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": false
+        },
+        {
+          "humanPassed": false,
+          "judgePassed": false
+        },
+        {
+          "humanPassed": false,
+          "judgePassed": false
+        },
+        {
+          "humanPassed": false,
+          "judgePassed": false
+        }
+      ],
+      "report": {
+        "n": 50,
+        "agreement": 0.78,
+        "agreementCI": {
+          "low": 0.6475818431054045,
+          "high": 0.8724621377569771
+        },
+        "underpowered": false,
+        "confusion": {
+          "tp": 24,
+          "fp": 9,
+          "fn": 2,
+          "tn": 15
+        },
+        "precisionFail": 0.7272727272727273,
+        "recallFail": 0.9230769230769231,
+        "f1Fail": 0.8135593220338984,
+        "cohenKappa": 0.5542949756888169,
+        "kappaLabel": "moderate",
+        "scoredN": 0,
+        "spearman": null,
+        "kendallTau": null
+      }
+    },
+    {
+      "pairs": [
+        {
+          "humanPassed": true,
+          "judgePassed": true,
+          "humanScore": 0.75,
+          "judgeScore": 0.1
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": true,
+          "humanScore": 0.5,
+          "judgeScore": 0.9
+        },
+        {
+          "humanPassed": false,
+          "judgePassed": false,
+          "humanScore": 0.25,
+          "judgeScore": 0.1
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": true,
+          "humanScore": 0.75,
+          "judgeScore": 0.1
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": true,
+          "humanScore": 0,
+          "judgeScore": 0.2
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": true,
+          "humanScore": 0.75,
+          "judgeScore": 0.1
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": true,
+          "humanScore": 0,
+          "judgeScore": 0.7
+        },
+        {
+          "humanPassed": false,
+          "judgePassed": false,
+          "humanScore": 0,
+          "judgeScore": 0.1
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": true,
+          "humanScore": 0.75,
+          "judgeScore": 0.7
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": true,
+          "humanScore": 0.25,
+          "judgeScore": 0.8
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": true,
+          "humanScore": 0.25,
+          "judgeScore": 0.4
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": true,
+          "humanScore": 0,
+          "judgeScore": 0
+        },
+        {
+          "humanPassed": false,
+          "judgePassed": true,
+          "humanScore": 0.5,
+          "judgeScore": 0.9
+        },
+        {
+          "humanPassed": false,
+          "judgePassed": true,
+          "humanScore": 0,
+          "judgeScore": 0.2
+        },
+        {
+          "humanPassed": false,
+          "judgePassed": false,
+          "humanScore": 0.25,
+          "judgeScore": 1
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": false,
+          "humanScore": 0.25,
+          "judgeScore": 0.6
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": true,
+          "humanScore": 0.5,
+          "judgeScore": 0.6
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": false,
+          "humanScore": 0.5,
+          "judgeScore": 0.9
+        },
+        {
+          "humanPassed": false,
+          "judgePassed": false,
+          "humanScore": 0.25,
+          "judgeScore": 0.5
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": true,
+          "humanScore": 0.25,
+          "judgeScore": 0.5
+        },
+        {
+          "humanPassed": false,
+          "judgePassed": false,
+          "humanScore": 0.5,
+          "judgeScore": 0.8
+        },
+        {
+          "humanPassed": false,
+          "judgePassed": false,
+          "humanScore": 0.5,
+          "judgeScore": 0.4
+        },
+        {
+          "humanPassed": false,
+          "judgePassed": false,
+          "humanScore": 1,
+          "judgeScore": 1
+        },
+        {
+          "humanPassed": false,
+          "judgePassed": true,
+          "humanScore": 0.5,
+          "judgeScore": 0.7
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": true,
+          "humanScore": 0.25,
+          "judgeScore": 0.8
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": false,
+          "humanScore": 0.25,
+          "judgeScore": 0.8
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": false,
+          "humanScore": 0.75,
+          "judgeScore": 0.3
+        },
+        {
+          "humanPassed": false,
+          "judgePassed": false,
+          "humanScore": 1,
+          "judgeScore": 0.4
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": true,
+          "humanScore": 0.25,
+          "judgeScore": 0.4
+        },
+        {
+          "humanPassed": false,
+          "judgePassed": false,
+          "humanScore": 0.75,
+          "judgeScore": 0.7
+        },
+        {
+          "humanPassed": false,
+          "judgePassed": false,
+          "humanScore": 0.75,
+          "judgeScore": 0.3
+        },
+        {
+          "humanPassed": false,
+          "judgePassed": true,
+          "humanScore": 0.5,
+          "judgeScore": 0.3
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": false,
+          "humanScore": 1,
+          "judgeScore": 0.5
+        },
+        {
+          "humanPassed": false,
+          "judgePassed": false,
+          "humanScore": 0.5,
+          "judgeScore": 0.7
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": false,
+          "humanScore": 1,
+          "judgeScore": 0.2
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": true,
+          "humanScore": 0.5,
+          "judgeScore": 0.1
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": true,
+          "humanScore": 0.5,
+          "judgeScore": 0.8
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": false,
+          "humanScore": 0.75,
+          "judgeScore": 0
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": false,
+          "humanScore": 0.25,
+          "judgeScore": 0.3
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": false,
+          "humanScore": 0.25,
+          "judgeScore": 1
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": true,
+          "humanScore": 0.5,
+          "judgeScore": 0.9
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": true,
+          "humanScore": 0.5,
+          "judgeScore": 0.4
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": true,
+          "humanScore": 1,
+          "judgeScore": 0.3
+        },
+        {
+          "humanPassed": false,
+          "judgePassed": true,
+          "humanScore": 0.75,
+          "judgeScore": 0.5
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": false,
+          "humanScore": 0.25,
+          "judgeScore": 0.3
+        },
+        {
+          "humanPassed": false,
+          "judgePassed": false,
+          "humanScore": 0.25,
+          "judgeScore": 0.6
+        },
+        {
+          "humanPassed": false,
+          "judgePassed": false,
+          "humanScore": 0.75,
+          "judgeScore": 0.8
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": true,
+          "humanScore": 0,
+          "judgeScore": 0.7
+        },
+        {
+          "humanPassed": false,
+          "judgePassed": true,
+          "humanScore": 0.5,
+          "judgeScore": 0.4
+        },
+        {
+          "humanPassed": false,
+          "judgePassed": false,
+          "humanScore": 0.25,
+          "judgeScore": 0.9
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": true,
+          "humanScore": 0.75,
+          "judgeScore": 0.9
+        },
+        {
+          "humanPassed": false,
+          "judgePassed": true,
+          "humanScore": 1,
+          "judgeScore": 1
+        },
+        {
+          "humanPassed": false,
+          "judgePassed": false,
+          "humanScore": 0.25,
+          "judgeScore": 0.2
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": true,
+          "humanScore": 1,
+          "judgeScore": 0.4
+        },
+        {
+          "humanPassed": false,
+          "judgePassed": false,
+          "humanScore": 0.25,
+          "judgeScore": 0.6
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": true,
+          "humanScore": 0.5,
+          "judgeScore": 0.4
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": true,
+          "humanScore": 1,
+          "judgeScore": 0.7
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": false,
+          "humanScore": 0.75,
+          "judgeScore": 0.8
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": true,
+          "humanScore": 0,
+          "judgeScore": 0.3
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": true,
+          "humanScore": 1,
+          "judgeScore": 0.8
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": true,
+          "humanScore": 0.5,
+          "judgeScore": 0.5
+        },
+        {
+          "humanPassed": false,
+          "judgePassed": false,
+          "humanScore": 1,
+          "judgeScore": 0
+        },
+        {
+          "humanPassed": false,
+          "judgePassed": true,
+          "humanScore": 0.75,
+          "judgeScore": 0.8
+        },
+        {
+          "humanPassed": false,
+          "judgePassed": false,
+          "humanScore": 0.25,
+          "judgeScore": 0.3
+        }
+      ],
+      "report": {
+        "n": 64,
+        "agreement": 0.703125,
+        "agreementCI": {
+          "low": 0.5822956740587202,
+          "high": 0.8009500041092477
+        },
+        "underpowered": false,
+        "confusion": {
+          "tp": 18,
+          "fp": 11,
+          "fn": 8,
+          "tn": 27
+        },
+        "precisionFail": 0.6206896551724138,
+        "recallFail": 0.6923076923076923,
+        "f1Fail": 0.6545454545454545,
+        "cohenKappa": 0.3956262425447316,
+        "kappaLabel": "fair",
+        "scoredN": 64,
+        "spearman": 0.0758510395726745,
+        "kendallTau": 0.06118151884858999
+      }
+    },
+    {
+      "pairs": [
+        {
+          "humanPassed": false,
+          "judgePassed": false
+        },
+        {
+          "humanPassed": false,
+          "judgePassed": false
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": true
+        },
+        {
+          "humanPassed": false,
+          "judgePassed": false
+        },
+        {
+          "humanPassed": false,
+          "judgePassed": false
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": true
+        },
+        {
+          "humanPassed": false,
+          "judgePassed": false
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": true
+        },
+        {
+          "humanPassed": false,
+          "judgePassed": false
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": true
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": true
+        },
+        {
+          "humanPassed": false,
+          "judgePassed": false
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": true
+        },
+        {
+          "humanPassed": false,
+          "judgePassed": false
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": true
+        },
+        {
+          "humanPassed": false,
+          "judgePassed": false
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": true
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": true
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": true
+        },
+        {
+          "humanPassed": false,
+          "judgePassed": false
+        },
+        {
+          "humanPassed": false,
+          "judgePassed": false
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": true
+        },
+        {
+          "humanPassed": false,
+          "judgePassed": false
+        },
+        {
+          "humanPassed": false,
+          "judgePassed": false
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": true
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": true
+        },
+        {
+          "humanPassed": false,
+          "judgePassed": false
+        },
+        {
+          "humanPassed": false,
+          "judgePassed": false
+        },
+        {
+          "humanPassed": false,
+          "judgePassed": false
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": true
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": true
+        },
+        {
+          "humanPassed": false,
+          "judgePassed": false
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": true
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": true
+        },
+        {
+          "humanPassed": false,
+          "judgePassed": false
+        },
+        {
+          "humanPassed": false,
+          "judgePassed": false
+        },
+        {
+          "humanPassed": false,
+          "judgePassed": false
+        },
+        {
+          "humanPassed": false,
+          "judgePassed": false
+        },
+        {
+          "humanPassed": false,
+          "judgePassed": false
+        },
+        {
+          "humanPassed": false,
+          "judgePassed": false
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": false
+        },
+        {
+          "humanPassed": false,
+          "judgePassed": false
+        },
+        {
+          "humanPassed": false,
+          "judgePassed": false
+        },
+        {
+          "humanPassed": false,
+          "judgePassed": false
+        },
+        {
+          "humanPassed": false,
+          "judgePassed": false
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": true
+        },
+        {
+          "humanPassed": false,
+          "judgePassed": false
+        },
+        {
+          "humanPassed": false,
+          "judgePassed": true
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": true
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": false
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": true
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": true
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": true
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": true
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": true
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": true
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": true
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": true
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": true
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": true
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": true
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": true
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": true
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": true
+        },
+        {
+          "humanPassed": false,
+          "judgePassed": false
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": true
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": true
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": true
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": true
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": true
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": true
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": true
+        },
+        {
+          "humanPassed": false,
+          "judgePassed": false
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": true
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": true
+        },
+        {
+          "humanPassed": false,
+          "judgePassed": false
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": true
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": true
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": true
+        },
+        {
+          "humanPassed": false,
+          "judgePassed": false
+        }
+      ],
+      "report": {
+        "n": 80,
+        "agreement": 0.9625,
+        "agreementCI": {
+          "low": 0.8954510802560568,
+          "high": 0.9871656636992113
+        },
+        "underpowered": false,
+        "confusion": {
+          "tp": 32,
+          "fp": 2,
+          "fn": 1,
+          "tn": 45
+        },
+        "precisionFail": 0.9411764705882353,
+        "recallFail": 0.9696969696969697,
+        "f1Fail": 0.955223880597015,
+        "cohenKappa": 0.9229781771501926,
+        "kappaLabel": "almost perfect",
+        "scoredN": 0,
+        "spearman": null,
+        "kendallTau": null
+      }
+    },
+    {
+      "pairs": [
+        {
+          "humanPassed": true,
+          "judgePassed": true,
+          "humanScore": 0.75,
+          "judgeScore": 0.2
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": true,
+          "humanScore": 0.75,
+          "judgeScore": 0.7
+        },
+        {
+          "humanPassed": false,
+          "judgePassed": false,
+          "humanScore": 0.5,
+          "judgeScore": 0
+        }
+      ],
+      "report": {
+        "n": 3,
+        "agreement": 1,
+        "agreementCI": {
+          "low": 0.43849391955098227,
+          "high": 1
+        },
+        "underpowered": true,
+        "confusion": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "tn": 2
+        },
+        "precisionFail": 1,
+        "recallFail": 1,
+        "f1Fail": 1,
+        "cohenKappa": 1,
+        "kappaLabel": "almost perfect",
+        "scoredN": 3,
+        "spearman": 0.8660254037844387,
+        "kendallTau": 0.8164965809277261
+      }
+    },
+    {
+      "pairs": [
+        {
+          "humanPassed": true,
+          "judgePassed": false
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": false
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": true
+        },
+        {
+          "humanPassed": false,
+          "judgePassed": true
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": false
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": true
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": true
+        },
+        {
+          "humanPassed": false,
+          "judgePassed": false
+        },
+        {
+          "humanPassed": false,
+          "judgePassed": false
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": true
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": true
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": true
+        },
+        {
+          "humanPassed": false,
+          "judgePassed": false
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": false
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": true
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": false
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": true
+        },
+        {
+          "humanPassed": false,
+          "judgePassed": false
+        },
+        {
+          "humanPassed": false,
+          "judgePassed": false
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": true
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": true
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": false
+        },
+        {
+          "humanPassed": false,
+          "judgePassed": false
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": true
+        },
+        {
+          "humanPassed": false,
+          "judgePassed": false
+        }
+      ],
+      "report": {
+        "n": 25,
+        "agreement": 0.72,
+        "agreementCI": {
+          "low": 0.524230281034417,
+          "high": 0.8571632616261842
+        },
+        "underpowered": false,
+        "confusion": {
+          "tp": 7,
+          "fp": 6,
+          "fn": 1,
+          "tn": 11
+        },
+        "precisionFail": 0.5384615384615384,
+        "recallFail": 0.875,
+        "f1Fail": 0.6666666666666667,
+        "cohenKappa": 0.44794952681388006,
+        "kappaLabel": "moderate",
+        "scoredN": 0,
+        "spearman": null,
+        "kendallTau": null
+      }
+    },
+    {
+      "pairs": [
+        {
+          "humanPassed": true,
+          "judgePassed": true
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": true
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": true
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": true
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": true
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": true
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": true
+        },
+        {
+          "humanPassed": true,
+          "judgePassed": true
+        }
+      ],
+      "report": {
+        "n": 8,
+        "agreement": 1,
+        "agreementCI": {
+          "low": 0.6755843804891231,
+          "high": 1
+        },
+        "underpowered": true,
+        "confusion": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 8
+        },
+        "precisionFail": null,
+        "recallFail": null,
+        "f1Fail": null,
+        "cohenKappa": 1,
+        "kappaLabel": "almost perfect",
+        "scoredN": 0,
+        "spearman": null,
+        "kendallTau": null
+      }
+    },
+    {
+      "pairs": [
+        {
+          "humanPassed": false,
+          "judgePassed": false
+        },
+        {
+          "humanPassed": false,
+          "judgePassed": false
+        },
+        {
+          "humanPassed": false,
+          "judgePassed": false
+        },
+        {
+          "humanPassed": false,
+          "judgePassed": false
+        },
+        {
+          "humanPassed": false,
+          "judgePassed": false
+        },
+        {
+          "humanPassed": false,
+          "judgePassed": false
+        },
+        {
+          "humanPassed": false,
+          "judgePassed": false
+        },
+        {
+          "humanPassed": false,
+          "judgePassed": false
+        }
+      ],
+      "report": {
+        "n": 8,
+        "agreement": 1,
+        "agreementCI": {
+          "low": 0.6755843804891231,
+          "high": 1
+        },
+        "underpowered": true,
+        "confusion": {
+          "tp": 8,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0
+        },
+        "precisionFail": 1,
+        "recallFail": 1,
+        "f1Fail": 1,
+        "cohenKappa": 1,
+        "kappaLabel": "almost perfect",
+        "scoredN": 0,
+        "spearman": null,
+        "kendallTau": null
+      }
+    }
+  ],
+  "cohenKappa": [
+    {
+      "c": {
+        "tp": 5,
+        "fp": 3,
+        "fn": 2,
+        "tn": 10
+      },
+      "kappa": 0.4680851063829787
+    },
+    {
+      "c": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "tn": 10
+      },
+      "kappa": 1
+    },
+    {
+      "c": {
+        "tp": 10,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0
+      },
+      "kappa": 1
+    },
+    {
+      "c": {
+        "tp": 4,
+        "fp": 4,
+        "fn": 4,
+        "tn": 4
+      },
+      "kappa": 0
+    },
+    {
+      "c": {
+        "tp": 0,
+        "fp": 5,
+        "fn": 5,
+        "tn": 0
+      },
+      "kappa": -1
+    },
+    {
+      "c": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0
+      },
+      "kappa": 0
+    }
+  ],
+  "rank": [
+    {
+      "x": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "y": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "spearman": 1,
+      "kendall": 1
+    },
+    {
+      "x": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "y": [
+        4,
+        3,
+        2,
+        1
+      ],
+      "spearman": -1,
+      "kendall": -1
+    },
+    {
+      "x": [
+        1,
+        1,
+        2,
+        3
+      ],
+      "y": [
+        1,
+        2,
+        2,
+        3
+      ],
+      "spearman": 0.8333333333333334,
+      "kendall": 0.8
+    },
+    {
+      "x": [
+        1,
+        1,
+        1
+      ],
+      "y": [
+        1,
+        2,
+        3
+      ],
+      "spearman": null,
+      "kendall": null
+    },
+    {
+      "x": [
+        0.5
+      ],
+      "y": [
+        0.5
+      ],
+      "spearman": null,
+      "kendall": null
+    },
+    {
+      "x": [
+        0,
+        0.25,
+        0.25,
+        1,
+        0.75
+      ],
+      "y": [
+        0.1,
+        0.3,
+        0.2,
+        0.9,
+        0.9
+      ],
+      "spearman": 0.9473684210526315,
+      "kendall": 0.8888888888888888
+    }
+  ],
+  "wilson": [
+    {
+      "s": 0,
+      "n": 0,
+      "ci": {
+        "low": 0,
+        "high": 0
+      }
+    },
+    {
+      "s": 0,
+      "n": 10,
+      "ci": {
+        "low": 0,
+        "high": 0.2775401687666166
+      }
+    },
+    {
+      "s": 10,
+      "n": 10,
+      "ci": {
+        "low": 0.7224598312333834,
+        "high": 1
+      }
+    },
+    {
+      "s": 5,
+      "n": 10,
+      "ci": {
+        "low": 0.23658959361548731,
+        "high": 0.7634104063845126
+      }
+    },
+    {
+      "s": 1,
+      "n": 25,
+      "ci": {
+        "low": 0.007096050386699165,
+        "high": 0.19544472405022525
+      }
+    },
+    {
+      "s": 0,
+      "n": 16,
+      "ci": {
+        "low": 0,
+        "high": 0.19361341827271994
+      }
+    },
+    {
+      "s": 47,
+      "n": 50,
+      "ci": {
+        "low": 0.8378265662912299,
+        "high": 0.9793854036353695
+      }
+    },
+    {
+      "s": 3,
+      "n": 7,
+      "ci": {
+        "low": 0.15821692226262685,
+        "high": 0.7495457695909742
+      }
+    }
+  ],
+  "fleiss": [
+    {
+      "items": [
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "kappa": 0.33333333333333326
+    },
+    {
+      "items": [
+        [
+          3,
+          0
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "kappa": 1
+    },
+    {
+      "items": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "kappa": 0.3277777777777779
+    },
+    {
+      "items": [
+        [
+          1,
+          0
+        ]
+      ],
+      "kappa": null
+    },
+    {
+      "items": [
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "kappa": 1
+    }
+  ],
+  "consensus": [
+    {
+      "labels": [
+        true
+      ],
+      "result": {
+        "passed": true,
+        "agreement": 1,
+        "unanimous": true
+      }
+    },
+    {
+      "labels": [
+        false
+      ],
+      "result": {
+        "passed": false,
+        "agreement": 1,
+        "unanimous": true
+      }
+    },
+    {
+      "labels": [
+        true,
+        false
+      ],
+      "result": {
+        "passed": false,
+        "agreement": 0.5,
+        "unanimous": false
+      }
+    },
+    {
+      "labels": [
+        true,
+        true,
+        false
+      ],
+      "result": {
+        "passed": true,
+        "agreement": 0.6666666666666666,
+        "unanimous": false
+      }
+    },
+    {
+      "labels": [
+        false,
+        false,
+        true,
+        true
+      ],
+      "result": {
+        "passed": false,
+        "agreement": 0.5,
+        "unanimous": false
+      }
+    },
+    {
+      "labels": [],
+      "result": null
+    }
+  ],
+  "interAnnotator": [
+    {
+      "labels": [
+        [
+          true,
+          true
+        ],
+        [
+          false,
+          true
+        ],
+        [
+          false,
+          false,
+          false
+        ],
+        [
+          true
+        ]
+      ],
+      "report": {
+        "multiRatedItems": 3,
+        "fleissKappa": 0.31944444444444453,
+        "kappaLabel": "fair",
+        "percentAgreement": 0.8333333333333334
+      }
+    },
+    {
+      "labels": [
+        [
+          true
+        ]
+      ],
+      "report": {
+        "multiRatedItems": 0,
+        "fleissKappa": null,
+        "kappaLabel": null,
+        "percentAgreement": null
+      }
+    },
+    {
+      "labels": [
+        [
+          true,
+          false
+        ],
+        [
+          true,
+          false
+        ]
+      ],
+      "report": {
+        "multiRatedItems": 2,
+        "fleissKappa": -1,
+        "kappaLabel": "poor",
+        "percentAgreement": 0.5
+      }
+    }
+  ],
+  "kappaLabel": [
+    {
+      "k": -0.1,
+      "label": "poor"
+    },
+    {
+      "k": 0,
+      "label": "poor"
+    },
+    {
+      "k": 0.005,
+      "label": "poor"
+    },
+    {
+      "k": 0.01,
+      "label": "slight"
+    },
+    {
+      "k": 0.2,
+      "label": "slight"
+    },
+    {
+      "k": 0.21,
+      "label": "fair"
+    },
+    {
+      "k": 0.4,
+      "label": "fair"
+    },
+    {
+      "k": 0.6,
+      "label": "moderate"
+    },
+    {
+      "k": 0.8,
+      "label": "substantial"
+    },
+    {
+      "k": 0.81,
+      "label": "almost perfect"
+    },
+    {
+      "k": 1,
+      "label": "almost perfect"
+    }
+  ]
+}
