@@ -128,9 +128,14 @@ on the trace, and every fix is backed by a dataset the team can re-run.
 
 - **Read before you write.** Always fetch the full trace before scoring it.
   Never score from the list summary.
-- **AI-Grader runs cost real inference** and are capped per plan (50/mo Free,
-  2,000/mo Pro). Don't loop test execution to "see what happens" — each run
-  consumes quota. Run deliberately.
+- **AI runs cost real inference, on the user's own provider key.** AI Grader,
+  Vera and playground/prompt execution only run against an OpenAI/Anthropic/Google
+  key connected in Settings → Providers (theirs, or a workspace owner's shared
+  key). There's no Enprompta-funded allowance and no plan cap, so every one of
+  those calls is billed to the user by their provider. Don't loop test execution
+  to "see what happens." Run deliberately. On a "no provider key" error, tell the
+  user to connect one; don't retry. Rule-based evaluators (regex, keyword, schema,
+  length) never call a model and cost nothing.
 - **Reasoning is mandatory** when scoring. A bare number is noise.
 - **Surface scope errors, don't paper over them.** If a write call is denied,
   the key lacks the scope — say so plainly.
