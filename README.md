@@ -66,6 +66,20 @@ npx skills add enprompta/enprompta-skills --skill enprompta-agent-eval
 > failures. The live adapter for the real agent hasn't been run against the API
 > yet.
 
+## Install without `npx`
+
+`skills/install.sh` copies a skill folder into any agent's skills directory —
+useful when `npx` isn't available, or when your agent keeps its skills
+somewhere other than `.claude/skills`. It replaces an existing install rather
+than merging into it, so a reference page retired upstream doesn't linger.
+
+```bash
+skills/install.sh                                   # all skills, ./.claude/skills
+skills/install.sh enprompta-instrumentation --user  # ~/.claude/skills
+skills/install.sh all --dir ~/.cursor/skills        # any other agent
+skills/install.sh --help
+```
+
 ## Usage
 
 1. Install a skill (above).
