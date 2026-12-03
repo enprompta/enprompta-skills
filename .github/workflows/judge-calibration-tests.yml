@@ -1,0 +1,30 @@
+name: judge-calibration tests
+
+on:
+  push:
+    branches: [main]
+    paths: ['skills/enprompta-judge-calibration/**', '.github/workflows/judge-calibration-tests.yml']
+  pull_request:
+    paths: ['skills/enprompta-judge-calibration/**', '.github/workflows/judge-calibration-tests.yml']
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest]
+        python: ['3.10', '3.12', '3.13']
+        include:
+          - os: windows-latest
+            python: '3.13'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Unit, parity and refund-policy example tests
+        run: python -m unittest discover -s skills/enprompta-judge-calibration/tests -v

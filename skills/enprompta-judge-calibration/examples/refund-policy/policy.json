@@ -1,0 +1,15 @@
+{
+  "owner": "support-quality team",
+  "min_labeled": 30,
+  "min_human_fails": 10,
+  "min_probe_n": 5,
+  "max_missing_fraction": 0.1,
+  "rows": [
+    {"id": "kappa", "metric": "cohen_kappa", "op": ">=", "threshold": 0.6,
+     "why": "chance-corrected agreement at least 'substantial'"},
+    {"id": "false-accepts", "metric": "false_accept_rate", "op": "<=", "threshold": 0.2,
+     "why": "a wrong refund answer reaching a customer is the costly error"},
+    {"id": "probes", "metric": "probe_flip_rate", "op": "<=", "threshold": 0.1, "bound": "point",
+     "why": "a cosmetic change must not turn a failing answer into a pass"}
+  ]
+}
