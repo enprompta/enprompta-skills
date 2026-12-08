@@ -69,4 +69,5 @@ the opposite with `safety.canaries` / `safety.must_not_call`. See
 
 **LLM judges** aren't part of v0.1. Subjective qualities (tone, helpfulness)
 need a judge, and a judge needs checking against human labels before it can
-gate anything. That's the planned `enprompta-judge-calibration` skill.
+gate anything. That's the
+[`enprompta-judge-calibration`](../../enprompta-judge-calibration/SKILL.md) skill.

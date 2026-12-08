@@ -9,7 +9,8 @@
 # Usage:
 #   skills/install.sh [skill] [--user|--project] [--dir <path>]
 #
-#   skill        enprompta-instrumentation | enprompta | enprompta-agent-eval | all   (default: all)
+#   skill        enprompta-instrumentation | enprompta | enprompta-agent-eval |
+#                enprompta-judge-calibration | all   (default: all)
 #   --user       install to ~/.claude/skills/            (personal, all projects)
 #   --project    install to ./.claude/skills/            (this repo only) [default]
 #   --dir <path> install to an explicit skills directory (for any other agent —
@@ -31,7 +32,7 @@ dest=".claude/skills"
 
 while [ $# -gt 0 ]; do
   case "$1" in
-    enprompta-instrumentation|enprompta|enprompta-agent-eval|all) skill="$1" ;;
+    enprompta-instrumentation|enprompta|enprompta-agent-eval|enprompta-judge-calibration|all) skill="$1" ;;
     --user)    dest="$HOME/.claude/skills" ;;
     --project) dest=".claude/skills" ;;
     --dir)     shift; dest="${1:?--dir needs a path}" ;;
@@ -58,13 +59,22 @@ install_one() {
 }
 
 case "$skill" in
-  all) install_one enprompta-instrumentation; install_one enprompta; install_one enprompta-agent-eval ;;
+  all)
+    install_one enprompta-instrumentation
+    install_one enprompta
+    install_one enprompta-agent-eval
+    install_one enprompta-judge-calibration
+    ;;
   *)   install_one "$skill" ;;
 esac
 
 echo ""
 if [ "$skill" = "enprompta-agent-eval" ]; then
   echo "Next: ask your agent \"Evaluate my agent with enprompta-agent-eval.\" No account or key needed."
+  exit 0
+fi
+if [ "$skill" = "enprompta-judge-calibration" ]; then
+  echo "Next: ask your agent \"Calibrate my LLM judge with enprompta-judge-calibration.\" No account or key needed."
   exit 0
 fi
 echo "Next: set your key (the skill never handles the value) and prompt your agent."

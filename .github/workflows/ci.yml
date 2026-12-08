@@ -45,6 +45,7 @@ jobs:
           test -f .claude/skills/enprompta-instrumentation/SKILL.md
           test -f .claude/skills/enprompta/SKILL.md
           test -f .claude/skills/enprompta-agent-eval/SKILL.md
+          test -f .claude/skills/enprompta-judge-calibration/SKILL.md
 
           # A file deleted upstream must not survive a reinstall.
           touch .claude/skills/enprompta/reference/RETIRED.md
